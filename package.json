@@ -1,6 +1,6 @@
 {
   "name": "decky-clipper",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Record your screen.",
   "type": "module",
   "scripts": {
