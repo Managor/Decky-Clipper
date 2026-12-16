@@ -1,9 +1,4 @@
----
 name: Bug report
-about: Default bug report
-title: ''
-labels: ''
-assignees: ''
 body:
   - type: textarea
     id: description
