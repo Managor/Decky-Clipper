@@ -1,5 +1,4 @@
 name: Bug report
-description: Report a problem with Decky-Clipper
 body:
   - type: textarea
     id: description
