@@ -1,4 +1,5 @@
 name: Bug report
+description: Report a problem with Decky-Clipper
 body:
   - type: textarea
     id: description
@@ -9,4 +10,3 @@ body:
     attributes:
       label: Logs
       description: Found in ~/homebrew/logs/Decky-Clipper/
-
